@@ -1,1 +1,1 @@
-*[Sample for explorerHat](https://gist.github.com/n-o-t/63a16c76907f12f2ee75f457bea3abab)
+[Sample for explorerHat](https://gist.github.com/n-o-t/63a16c76907f12f2ee75f457bea3abab)
